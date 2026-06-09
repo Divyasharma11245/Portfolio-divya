@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+.nav{
+    height: 3rem;
+    width: 50%;
+    position: fixed;
+    z-index: 100;
+    margin-top: 2%;
+    justify-self: center;
+    /* border: 2px solid black; */
+    border-radius: 12px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(60deg,rgba(248, 235, 219), rgba(254, 244, 232));
+    backdrop-filter: blur(10px); 
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+.nav li{
+    margin-left: 2.6rem;
+    align-self: center;
+}
+
+li{
+    text-decoration: none;
+    font-weight: 700; 
+}
+
+li:hover{
+    color: rgb(250, 112, 2);
+    text-decoration: underline;
+    text-underline-offset: 15px;
+    transition: text-decoration ease-in-out 1s;
+}
+
+.nav-btn{
+    color: white;
+    background-color: rgba(250, 112, 2);;
+    border-radius: 15px;
+    font-size: 1rem;
+    padding: 0.5rem 0.8rem;
+    border: none;
+    box-shadow: 0 3px 20px rgba(0, 0, 0, 0.3);
+}
+
+nav i{
+    border: 1px solid rgba(231, 235, 238);
+    background-color: rgba(231, 235, 238);
+    border-radius: 50%;
+    height: 1rem;
+    width: 1rem;
+}
+
+.nav-btn:hover{
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);;
+    transform: scale(1.01, 1.01);
+    transition:box-shadow ease-in-out 0.2s;
+    background-color: rgb(250, 112, 2);
+    color: black;
+}
+

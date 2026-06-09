@@ -1,0 +1,20 @@
+.form-div{
+    padding: 2rem 1rem;
+    box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.4);
+    border-radius: 15px;;
+}
+
+.form-div input, 
+.form-div textarea{
+    background-color: rgba(251, 237, 226);
+    border: none;
+}
+
+.form-control:focus{
+    border-color: rgb(250, 112, 2);
+    box-shadow: 0 0 5px rgba(250, 112, 2, 0.5);
+}
+
+.btn{
+    width: 100%;
+}

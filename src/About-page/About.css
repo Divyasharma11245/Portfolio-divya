@@ -1,0 +1,19 @@
+.about-para{
+    background-color: rgba(240, 236, 237);
+    padding: 1.8rem;
+    border-radius: 20px;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+
+.num h1{
+    color: rgba(250, 112, 2);
+    font-weight: 600;
+    margin-right: 7rem;
+    font-size: 2rem;
+}
+
+.home{
+    padding-top: 3rem;
+    padding-bottom: 8rem;
+}

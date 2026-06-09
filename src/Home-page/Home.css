@@ -1,0 +1,69 @@
+.home{
+    background: -o-linear-gradient(60deg, rgba(249, 231, 211), white, white, white, white, white);
+    padding-top: 15rem;
+}
+
+.logos{
+    display: flex;
+    justify-content: space-between;
+    width: 40%;
+
+}
+
+.logos img{
+    height: 2rem;
+    border-radius: 7px;;
+}
+
+.logos img:hover{
+    box-shadow: 0 3px 20px rgba(0, 0, 0, 0.3);;
+}
+
+.btn-div{
+    display: flex;
+    width: 100%;
+}
+
+.home-btn{
+    color: white;
+    background-color: rgba(250, 112, 2);;
+    border-radius: 20px;
+    font-size: 1rem;
+    padding: 0.5rem 1.5rem;
+    border: none;
+    margin-right: 2rem;
+}
+
+.home-btn i{
+    margin-right :1rem;
+}
+
+#btn2{
+    background-color: white;
+    border: 2px solid rgba(250, 112, 2);
+    color: black;
+    box-shadow: none;
+}
+
+#btn2:hover{
+    background-color: rgba(250, 112, 2);
+    color: white;
+}
+.home-btn:hover{
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);;
+    transform: scale(1.01, 1.01);
+    transition:box-shadow ease-in-out 0.2s;
+    background-color: rgba(250, 112, 2);
+}
+
+
+.content h1 {
+  border-right: 2px solid black; 
+  animation: blink 0.75s step-end infinite;
+}
+
+@keyframes blink {
+  from, to { border-color: transparent }
+  50% { border-color: black; }
+}
+

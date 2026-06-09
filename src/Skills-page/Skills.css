@@ -1,0 +1,11 @@
+.skills{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    align-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.home{
+    padding-top: 3rem;;
+}
