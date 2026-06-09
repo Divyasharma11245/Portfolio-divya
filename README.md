@@ -1,21 +1,83 @@
-<<<<<<< HEAD
-# React + Vite
+# 🚀 Divya Sharma Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive personal portfolio website built using React.js to showcase my skills, projects, achievements, and experience as a Software Developer.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Portfolio Link](#)
 
-## React Compiler
+## 📌 About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This portfolio highlights:
 
-## Expanding the ESLint configuration
+* My technical skills and technologies
+* Featured projects
+* Academic achievements
+* DSA journey and problem-solving experience
+* Contact information for collaboration and opportunities
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Portfolio-divya
-This is my personal portfolio which i made from scratch using react.
->>>>>>> 17369623ddb872b106cd940038bcc0a1120813ff
+## 🛠️ Tech Stack
+
+### Frontend
+
+* React.js
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* Bootstrap
+
+### Additional Tools
+
+* EmailJS (Contact Form Integration)
+* Font Awesome Icons
+* Git & GitHub
+
+## ✨ Features
+
+* Responsive Design
+* Smooth Navigation
+* Dynamic Skills Section
+* Project Showcase
+* Resume Download
+* Contact Form with EmailJS Integration
+* Social Media Links
+* Professional UI/UX
+
+## 📂 Project Structure
+
+```text
+src/
+├── components/
+├── assets/
+├── App.jsx
+├── main.jsx
+└── styles/
+```
+
+## 📧 Contact
+
+**Divya Sharma**
+
+* LinkedIn: https://www.linkedin.com/in/divya-sharma435
+* GitHub: https://github.com/
+* Email: [divyasharma11245@gmail.com](mailto:divyasharma11245@gmail.com)
+
+## 🚀 Running Locally
+
+```bash
+git clone <repository-url>
+
+cd portfolio
+
+npm install
+
+npm run dev
+```
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+⭐ If you like this project, feel free to star the repository.
